@@ -136,3 +136,29 @@ h3{
   .card{ padding: 22px; }
   h1{ font-size: 1.7rem; }
 }
+
+/* QR KOD */
+.qrcode {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.qrcode img {
+  width: 140px;
+  height: 140px;
+  border-radius: 16px;
+  padding: 10px;
+  background: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  transition: transform 0.3s ease;
+}
+
+.qrcode img:hover {
+  transform: scale(1.05);
+}
+
+.qrcode p {
+  margin-top: 8px;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
